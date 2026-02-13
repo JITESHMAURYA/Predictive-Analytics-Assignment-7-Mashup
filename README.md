@@ -41,8 +41,8 @@ Install ffmpeg:
 ## Installation (local development)
 
 1. Clone the repo and change into it:
-   git clone https://github.com/HiteshhYadav/Mashup_Assign7.git
-   cd Mashup_Assign7
+   git clone https://github.com/JITESHMAURYA/Predictive-Analytics-Assignment-7-Mashup.git
+   cd Predictive-Analytics-Assignment-7-Mashup
 
 2. Create a virtual environment and activate it:
    python -m venv venv
